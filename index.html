@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ramisha Rafiq - Mathematics student and aspiring web developer. Explore my skills, projects and certifications.">
+    <title>Ramisha Rafiq | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+        <button class="close-sidebar" id="closeSidebar" aria-label="Close navigation">&times;</button>
+
+        <a href="#home" class="brand">
+            <span class="brand-icon">R</span>
+            <span>Ramisha<span class="brand-dot">.</span></span>
+        </a>
+
+        <div class="sidebar-profile">
+            <div class="profile-placeholder">RR</div>
+            <h3>Ramisha Rafiq</h3>
+            <p>Mathematics Student | Web Developer</p>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Main navigation">
+            <a href="#home" class="nav-link active"><span>01</span> Home</a>
+            <a href="#about" class="nav-link"><span>02</span> About Me</a>
+            <a href="#skills" class="nav-link"><span>03</span> Skills</a>
+            <a href="#education" class="nav-link"><span>04</span> Education</a>
+            <a href="#projects" class="nav-link"><span>05</span> Projects</a>
+            <a href="#certifications" class="nav-link"><span>06</span> Certifications</a>
+            <a href="#resume" class="nav-link"><span>07</span> CV / Resume</a>
+            <a href="#services" class="nav-link"><span>08</span> Services</a>
+            <a href="#contact" class="nav-link"><span>09</span> Contact</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>© <span class="copyright-year">2026</span> Ramisha Rafiq</p>
+            <p>Designed with purpose.</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <!-- HOME -->
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <span class="eyebrow"><span class="status-dot"></span> WELCOME TO MY PORTFOLIO</span>
+                <h1>Hi, I'm <span class="gradient-text">Ramisha Rafiq</span></h1>
+                <h2>Mathematics Student & <span class="gradient-text">Aspiring Web Developer</span></h2>
+                <p class="hero-description">
+                    I enjoy combining mathematical thinking with technology to build
+                    practical, user-friendly web applications and digital solutions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Explore My Work <span>↗</span></a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="hero-meta">
+                    <span>📍 Multan, Pakistan</span>
+                    <span>🎓 BS Mathematics — BZU</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-photo">
+                    <img src="assets/images/profile.jpg" alt="Ramisha Rafiq"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="hero-photo-fallback">RR</div>
+                </div>
+                <div class="floating-card card-top">
+                    <span class="floating-icon">✦</span>
+                    <div><strong>Creative</strong><small>Problem Solver</small></div>
+                </div>
+                <div class="floating-card card-bottom">
+                    <span class="floating-icon">⌘</span>
+                    <div><strong>Web Projects</strong><small>Built with purpose</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">GET TO KNOW ME</span>
+                <h2>About <span class="gradient-text">Me</span></h2>
+                <p>A little introduction about my background and interests.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Learning, building and growing.</h3>
+                    <p>
+                        I am a BS Mathematics student at Bahauddin Zakariya University,
+                        Multan. Alongside my academic studies, I am developing my skills
+                        in web development, programming and database applications.
+                    </p>
+                    <p>
+                        My mathematical background helps me approach problems
+                        logically, while my interest in technology motivates me to
+                        turn ideas into useful digital projects.
+                    </p>
+                    <p>
+                        I am interested in opportunities where I can keep learning,
+                        contribute to real projects and improve my practical skills.
+                    </p>
+                </div>
+
+                <div class="about-details">
+                    <div class="detail-card"><span>Full Name</span><strong>Ramisha Rafiq</strong></div>
+                    <div class="detail-card"><span>Degree</span><strong>BS Mathematics</strong></div>
+                    <div class="detail-card"><span>University</span><strong>BZU, Multan</strong></div>
+                    <div class="detail-card"><span>Location</span><strong>Multan, Pakistan</strong></div>
+                    <div class="detail-card"><span>Interests</span><strong>Technology & Mathematics</strong></div>
+                    <div class="detail-card"><span>Career Goal</span><strong>Web Development</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">WHAT I WORK WITH</span>
+                <h2>My <span class="gradient-text">Skills</span></h2>
+                <p>Technologies and areas I have worked with or studied.</p>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <div class="skill-icon">⌨</div>
+                    <h3>Frontend Development</h3>
+                    <p>HTML · CSS · JavaScript</p>
+                </article>
+                <article class="skill-card">
+                    <div class="skill-icon">⚙</div>
+                    <h3>Backend Development</h3>
+                    <p>Node.js · Express.js</p>
+                </article>
+                <article class="skill-card">
+                    <div class="skill-icon">▤</div>
+                    <h3>Database Management</h3>
+                    <p>SQL · PostgreSQL · SQL Server</p>
+                </article>
+                <article class="skill-card">
+                    <div class="skill-icon">⌘</div>
+                    <h3>Programming</h3>
+                    <p>Python · JavaScript</p>
+                </article>
+                <article class="skill-card">
+                    <div class="skill-icon">◈</div>
+                    <h3>Tools & Platforms</h3>
+                    <p>VS Code · GitHub · Vercel</p>
+                </article>
+                <article class="skill-card">
+                    <div class="skill-icon">∑</div>
+                    <h3>Additional Skills</h3>
+                    <p>Mathematics · Excel · Problem Solving</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">MY ACADEMIC JOURNEY</span>
+                <h2><span class="gradient-text">Education</span></h2>
+                <p>My current academic background.</p>
+            </div>
+
+            <div class="education-card">
+                <div class="education-icon">🎓</div>
+                <div>
+                    <span class="education-date">Currently Studying</span>
+                    <h3>Bachelor of Science in Mathematics</h3>
+                    <h4>Bahauddin Zakariya University (BZU)</h4>
+                    <p>Multan, Pakistan</p>
+                    <p>Coursework includes mathematics, abstract algebra, real analysis and related areas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">SELECTED WORK</span>
+                <h2>My <span class="gradient-text">Projects</span></h2>
+                <p>Practical projects that reflect my learning and development.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-number">PROJECT 01</div>
+                    <div class="project-art project-art-one"><span>01</span></div>
+                    <div class="project-content">
+                        <h3>University Course Registration & Management System</h3>
+                        <p>
+                            A web-based university system for student accounts,
+                            course registration, teacher management and inventory
+                            management, with an administrative dashboard.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            <span>Node.js</span><span>Express</span><span>PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://university-course-system-97gfwuizl-ramisha2.vercel.app/"
+                               target="_blank" rel="noopener noreferrer">Live Website ↗</a>
+                            <a href="https://github.com/RamishaRafiq/university-course-system"
+                               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">PROJECT 02</div>
+                    <div class="project-art project-art-two"><span>02</span></div>
+                    <div class="project-content">
+                        <h3>Algebra Group Theory Explorer & AI Tutor</h3>
+                        <p>
+                            An interactive learning platform covering finite Abelian
+                            groups, dihedral groups, permutation groups, order and
+                            inverse, cyclic generators, guided exercises and an AI tutor.
+                        </p>
+                        <div class="project-tags">
+                            <span>Mathematics</span><span>Group Theory</span>
+                            <span>Web Development</span><span>AI Tutor</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://algebra-pearl.vercel.app"
+                               target="_blank" rel="noopener noreferrer">Live Website ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">PROJECT 03</div>
+                    <div class="project-art project-art-three"><span>03</span></div>
+                    <div class="project-content">
+                        <h3>Real Analysis CGPA Calculation System</h3>
+                        <p>
+                            An academic web application designed to help students
+                            calculate their CGPA using academic grade and credit-hour
+                            information.
+                        </p>
+                        <div class="project-tags">
+                            <span>Real Analysis</span><span>CGPA</span>
+                            <span>Web Development</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://real-analysis-cgpa-calculation-syst.vercel.app/"
+                               target="_blank" rel="noopener noreferrer">Live Website ↗</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section id="certifications" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">PROFESSIONAL DEVELOPMENT</span>
+                <h2>My <span class="gradient-text">Certifications</span></h2>
+                <p>Courses and certificates that support my learning journey.</p>
+            </div>
+
+            <div class="certificate-card">
+                <div class="certificate-icon">✦</div>
+                <div class="certificate-info">
+                    <span class="certificate-label">CERTIFICATE</span>
+                    <h3>Digital Marketing</h3>
+                    <p>GrowBiz Network</p>
+                    <p class="certificate-note">Certificate image will be added here.</p>
+                </div>
+                <div class="certificate-preview">
+                    <span>Certificate</span>
+                    <small>Image coming soon</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUME -->
+        <section id="resume" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">MY PROFESSIONAL PROFILE</span>
+                <h2>CV / <span class="gradient-text">Resume</span></h2>
+                <p>Download my CV to learn more about my education, skills and projects.</p>
+            </div>
+
+            <div class="resume-card">
+                <div class="resume-symbol">PDF</div>
+                <div class="resume-info">
+                    <h3>Ramisha Rafiq — CV</h3>
+                    <p>My academic background, technical skills and project experience.</p>
+                </div>
+                <a class="btn btn-primary" href="assets/documents/Ramisha_Rafiq_CV.pdf"
+                   target="_blank" rel="noopener noreferrer">View / Download CV ↗</a>
+            </div>
+            <p class="small-note">Add your PDF file to the documents folder using the exact filename shown above.</p>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">HOW I CAN CONTRIBUTE</span>
+                <h2>My <span class="gradient-text">Services</span></h2>
+                <p>Areas where I can apply my current skills and knowledge.</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">⌘</div>
+                    <h3>Website Development</h3>
+                    <p>Building responsive websites using HTML, CSS and JavaScript.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">✧</div>
+                    <h3>Frontend Development</h3>
+                    <p>Creating clean layouts and user-friendly website interfaces.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">▤</div>
+                    <h3>Database Applications</h3>
+                    <p>Working with database-backed applications and basic management features.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">∑</div>
+                    <h3>Academic Solutions</h3>
+                    <p>Mathematics-focused academic tools and calculation projects.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">LET'S CONNECT</span>
+                <h2>Contact <span class="gradient-text">Me</span></h2>
+                <p>Feel free to connect regarding opportunities, projects or collaboration.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's start a conversation.</h3>
+                    <p>I am open to learning opportunities, internships and suitable projects.</p>
+                    <div class="contact-item">
+                        <span>✉</span>
+                        <div><small>Email</small><strong>Add your email address</strong></div>
+                    </div>
+                    <div class="contact-item">
+                        <span>⌖</span>
+                        <div><small>Location</small><strong>Multan, Pakistan</strong></div>
+                    </div>
+                    <div class="contact-item">
+                        <span>in</span>
+                        <div><small>LinkedIn</small><strong>Add your LinkedIn profile link</strong></div>
+                    </div>
+                </div>
+
+                <div class="contact-form-area">
+                    <h3>Connect with me</h3>
+                    <p>Use the links below to visit my professional profiles.</p>
+                    <div class="contact-buttons">
+                        <a class="btn btn-primary" href="https://www.linkedin.com/"
+                           target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                        <a class="btn btn-outline" href="https://github.com/RamishaRafiq"
+                           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                    <p class="small-note">My personal profile links and email will be added here.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="main-footer">
+            <p class="copyright">© 2026 Ramisha Rafiq</p>
+            <p>Built with curiosity and creativity.</p>
+        </footer>
+
+    </main>
+</body>
+</html>
